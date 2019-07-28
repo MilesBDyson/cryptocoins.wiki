@@ -13,4 +13,4 @@ When a player logs off and others are still in the area, the ISP Router will aut
 * [[Wifi Router]]
 * [[Cryptocoins]]
 
-![mycoins](https://i.imgur.com/BMsZ4fW.png)
+![cryptocoins](https://i.imgur.com/eeyo9Km.png)
