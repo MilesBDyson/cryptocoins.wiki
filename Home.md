@@ -1,4 +1,4 @@
-# MyCoins Mod for Minetest
+# Cryptocoins Mod for Minetest
 
 This mod will add cryptocurrency to Minetest, with 3 levels of computers to craft each will produce coins at different rates depending on computer and number of video cards installed. 
 
